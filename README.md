@@ -1,4 +1,4 @@
-# NorthBird# NORTHBIRD 🐦
+# NORTHBIRD 🐦
 
 **A collection of games, brought together by Northbird.**
 
